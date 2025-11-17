@@ -1,0 +1,15 @@
+<template>
+  <lightning-card class="small-card">
+    <div class='slds-p-around_small' style="background-color: white; text-align:center;">
+        my name is <strong>{name}</strong>&nbsp;<c-variable-understading surname={surname}></c-variable-understading>
+    </div>
+    <div class='slds-p-around_small' style="background-color: white; text-align:center;">
+       EMployee Id: {employeeObj.employeeId}
+       EMployee city: {employeeObj.city}
+       <div class='slds-p-around_small'>
+         <lightning-button onclick={changeCity} label="click"></lightning-button>
+       </div>
+    </div>
+    </lightning-card>
+   
+</template>

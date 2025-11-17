@@ -1,0 +1,54 @@
+<template>
+
+    <h1>{Messaage}</h1>
+ <lightning-card title="Two way binding">
+
+<lightning-input label="enter your name" onchange={handleChange}></lightning-input>
+<strong>{Name}</strong>
+ </lightning-card>
+
+ <lightning-card>
+<lightning-input label="Enter First Number" name='num1' onchange={getValue}></lightning-input>
+<lightning-input label="Enter second Number" name='num2' onchange={getValue}></lightning-input>
+<lightning-button label="Add" onclick={calculate}></lightning-button>
+<strong>{addition}</strong>
+ </lightning-card>
+
+
+  <lightning-card title="Array of names">
+<ul>
+<template for:each={emplyeeNames} for:item="employee">
+<li key={employee}>{employee}</li>
+</template>
+</ul>
+ </lightning-card>
+
+ <lightning-card title="Array of employee List">
+<table>
+
+
+    <thead>
+        <tr>
+            <th>Employee Name</th>
+            <th>Employee City</th>
+             <th>Employee Email</th>
+              <th>Employee Phone</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        <template for:each={employeeList} for:item="employee">
+            <tr key={employee.employeeId}>
+                <td>{employee.name}</td>
+                <td>{employee.city}</td>
+                <td>{employee.email}</td>
+                <td>{employee.phone}</td>
+            </tr>
+        </template>
+    </tbody>
+</table>
+ </lightning-card>
+
+
+</template>

@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Bajaj Motors">
+         <div class="slds-var-m-around_medium">
+
+       <template for:each={ProductList} for:item="product" for:index="index">
+        <div key={product.productId}>
+            {product.productName}<br>
+            {product.productPrice}
+        </div>
+       </template>
+       <c-parent-component product-list={ProductList}>
+
+       </c-parent-component>
+         </div>
+        
+    </lightning-card>
+</template>

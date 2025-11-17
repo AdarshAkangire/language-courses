@@ -1,0 +1,42 @@
+<template>
+    <lightning-card title="Create lead record with edit record form">
+
+        <lightning-record-edit-form 
+        object-api-name="Lead">
+
+        <div class="slds-m-around_small">
+       <div class="slds-grid slds-wrap">
+        <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="FirstName"></lightning-input-field>
+        </div>
+         <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="LastName"></lightning-input-field>
+        </div>
+         <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="Company"></lightning-input-field>
+        </div>
+         <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="Phone"></lightning-input-field>
+        </div>
+         <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="Email"></lightning-input-field>
+        </div>
+          <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="Status"></lightning-input-field>
+        </div>
+          <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="Rating"></lightning-input-field>
+        </div>
+          <div class="slds-col slds-size_1-of-3">
+            <lightning-input-field  field-name="Industry"></lightning-input-field>
+        </div>
+        <div class="slds-col slds-size_3-of-3">
+         <lightning-button label="Create" type="submit"  variant="brand"></lightning-button>
+          <lightning-button label="Reset" type="reset" ></lightning-button>
+         </div>
+       </div>
+       </div>
+        </lightning-record-edit-form>
+    </lightning-card>
+    
+</template>

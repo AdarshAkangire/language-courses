@@ -1,0 +1,38 @@
+<template>
+    <lightning-card title="Addition Block">
+
+
+        <lightning-input label="Enter value 1" name="num1" onchange={handleInput}></lightning-input>
+        <lightning-input label="Enter value 2" name="num2" onchange={handleInput}></lightning-input>
+        <lightning-button label="calculate" onclick={Add}></lightning-button>
+        <p>Addition is:- {Addition}</p>
+    </lightning-card> 
+     <lightning-card  title="Subtraction block">
+
+
+        <lightning-input label="Enter value 1" name="num1" onchange={handleInput}></lightning-input>
+        <lightning-input label="Enter value 2" name="num2" onchange={handleInput}></lightning-input>
+        <lightning-button label="calculate" onclick={Sub}></lightning-button>
+        <p>Subtraction is:- {subResult}</p>
+    </lightning-card> 
+
+     <lightning-card  title="Multiplication block">
+
+
+        <lightning-input label="Enter value 1" name="num1" onchange={handleInput}></lightning-input>
+        <lightning-input label="Enter value 2" name="num2" onchange={handleInput}></lightning-input>
+        <lightning-button label="calculate" onclick={Mult}></lightning-button>
+        <p>Multiplication is:- {multResult}</p>
+    </lightning-card> 
+     <lightning-card  title="Division block">
+
+
+        <lightning-input label="Enter value 1" name="num1" onchange={handleInput}></lightning-input>
+        <lightning-input label="Enter value 2" name="num2" onchange={handleInput}></lightning-input>
+        <lightning-button label="calculate" onclick={Div}></lightning-button>
+        <p>Division is:- {divResult}</p>
+
+        <lightning-button label="Reset" onclick={reset}></lightning-button>
+    </lightning-card> 
+    
+</template> 

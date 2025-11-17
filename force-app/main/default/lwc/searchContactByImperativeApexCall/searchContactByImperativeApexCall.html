@@ -1,0 +1,36 @@
+<template>
+
+    <lightning-card title="Search Contact by account name">
+      <div class="slds-m-around_small">
+
+          <lightning-input class="slds-p-small_around"
+            type="search" 
+            placeholder="Enter name..."
+            value={searchKey}
+           onchange={handleChange}>
+        </lightning-input>
+
+        <div class="slds-m-top_small">
+            <lightning-button label="Search"   varient="brand" onclick={searchContactRecords}></lightning-button>
+         </div>
+      </div>
+      <div class="slds-m-around_small">
+         <template lwc:if={hasRecords}>
+          <lightning-datatable
+  key-field="Id"
+  data={searchedData}
+  columns={columns}>
+</lightning-datatable>
+
+        </template>
+         <template lwc:else>
+            <div class="slds-p-around_small">
+                ⚠️ No Data Found
+            </div>
+        </template>
+      </div>
+
+    
+    </lightning-card>
+    
+</template>

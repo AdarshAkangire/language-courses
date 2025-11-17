@@ -1,0 +1,21 @@
+<template>
+       <lightning-card title="Product Details Parent">
+    <div class="slds-m-around_small">
+        <template lwc:if={show}>
+             <ol type="1">
+
+     <li>Product Name:-{productDetails.productName}</li>
+     <li>Prodcut Price:-{productDetails.productPrice}</li>
+     <li>product Description:- {productDetails.productDescription}</li>
+     </ol>
+
+        </template>
+        <template lwc:else>
+            <div>No data found yet from child</div>
+        </template>
+
+    </div>
+<c-custom-event-child  ongetproductdetails={getProductDetailsFromChild}></c-custom-event-child>
+    </lightning-card>
+    
+</template>

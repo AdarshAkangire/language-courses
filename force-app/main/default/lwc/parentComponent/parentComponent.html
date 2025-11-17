@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Bajaj Puslar Varients">
+    <div class="slds-var-m-around_medium">
+    <template for:each={productVarients} for:item=varient>
+      <div key={varient.varientId}>
+        {varient.varientName}<br>
+        {varient.varientPrice}
+      </div>
+
+    </template>
+      <c-child-component product-list={productList} product-id={productId}>
+
+       </c-child-component>
+    </div>
+    </lightning-card>
+ 
+</template>

@@ -1,0 +1,21 @@
+<template>
+    
+    <lightning-card title="Product Details Child">
+<div class="slds-m-around_small">
+<lightning-button label="Get Product Details" onclick={getProductDetails}></lightning-button>
+</div>
+    <div class="slds-m-around_small">
+        <template lwc:if={show}>
+             <ol type="1">
+
+     <li>Product Name:- {productList.productName}</li>
+     <li>Product Price:- {productList.productPrice}</li>
+     <li>Product Description:- {productList.productDescription}</li>
+     </ol>
+
+        </template>
+
+    </div>
+
+    </lightning-card>
+</template>

@@ -1,0 +1,37 @@
+<template>
+    <lightning-card title="coditional Rendering">
+     <lightning-button variant="brand" label="First" title="Primary action" onclick={firstHandler} class="slds-m-left_x-small"></lightning-button>
+      <lightning-button variant="brand" label="Second" title="Primary action" onclick={secondHandler} class="slds-m-left_x-small"></lightning-button>
+       <lightning-button variant="brand" label="Third" title="Primary action" onclick={thirdHandler} class="slds-m-left_x-small"></lightning-button>
+
+       <template lwc:if={displayBox}>
+        
+         <template lwc:if={displayFirst}>
+         <div class='slds-p-around_small'>
+             1)  This is the first conditional rendering template
+         </div>
+
+         </template>
+     
+         <template lwc:if={displaySecond}>
+         <div class='slds-p-around_small'>
+            2)  This is the second conditional rendering template
+         </div>
+
+       </template>
+         <template lwc:if={displayThird}>
+         <div class='slds-p-around_small'>
+            3)  This is the third conditional rendering template
+         </div>
+
+       </template>
+       </template>
+       <template lwc:else>
+            <div class="slds-p-around_small">
+                ⚠️ No option clicked please select any option.
+            </div>
+        </template>
+      
+        
+    </lightning-card>
+</template>

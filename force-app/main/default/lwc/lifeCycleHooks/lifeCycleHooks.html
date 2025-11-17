@@ -1,0 +1,20 @@
+<template>
+
+    <lightning-card title="Employee Information">
+        <div class="slds-m-around_small">
+        <ul>
+            <li>{employeeObj.Id}</li>
+             <li>{employeeObj.Name}</li>
+              <li>{employeeObj.Email}</li>
+               <li>{employeeObj.Phone}</li>
+               <li>{employeeObj.Score}</li>
+
+        </ul>
+        <lightning-button label="Change Mail" onclick={changeMail}></lightning-button>
+    </div>
+    <div>
+         <small> <b>{employeeObj.Department}</b></small>       
+    </div>
+    </lightning-card>
+    
+</template>

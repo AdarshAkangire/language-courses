@@ -1,0 +1,18 @@
+<template>
+    <lightning-card>
+
+        <div class="slds-m-around_small">
+       <ol>
+        <template for:each={accountData} for:item="accountRecord">
+          
+            <li key={accountRecord.Id}><b>{accountRecord.Name}--{accountRecord.Phone}--{accountRecord.Rating}</b></li>
+
+        </template>
+        <template if:true={errorMessage}>
+           <small style="color:red;">Error: Error while loading the account data</small>
+        </template>
+    </ol>
+    </div>
+    <lightning-button label="Click" onclick={accountRecords}></lightning-button>
+    </lightning-card>
+</template>

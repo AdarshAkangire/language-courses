@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Create Account ">
+
+    <div class="slds-m-around_small">
+   <lightning-input label="Enter Account Name" onchange={getAccountName}></lightning-input>
+    </div>
+    <div class="slds-m-around_small">
+        <lightning-button label="Create"  variant="brand" onclick={createAccount}></lightning-button>
+    </div>
+
+    </lightning-card>
+</template>

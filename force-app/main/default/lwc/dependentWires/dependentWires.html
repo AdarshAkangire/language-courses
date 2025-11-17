@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Task Records">
+
+        <div class="slds-m-around_small">
+            <template for:each={taskList} for:item="taskRecord">
+
+                <ol key={taskRecord.Id} type="1">
+                    <li>Task Status:- {taskRecord.Status}</li>
+                    <li>Task Priority:- {taskRecord.Priority}</li>
+                    <li>Task Subject:- {taskRecord.Subject}</li>
+                    </br>
+                    
+                    
+                </ol>
+            </template>
+            
+        </div>
+    </lightning-card>
+    
+</template>

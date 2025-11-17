@@ -1,0 +1,36 @@
+<template>
+    <!-- <lightning-card title="Employee Information">
+        <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+            <thead>
+                <tr class="slds-line-height_reset">
+                 <th scope="col">Employee Name</th>
+                 <th scope="col">City</th>
+                 <th scope="col">Age</th>
+                <th scope="col">Salary</th>
+                </tr>
+            </thead>
+            <tbody>
+                <template for:each={employeesInfo} for:item="employee">
+                    <tr key={employee.id}>
+                     <td>{employee.name}</td>
+                     <td>{employee.city}</td>
+                     <td>{employee.age}</td>
+                     <td>{employee.salary}</td>
+                    </tr>
+                </template>
+            </tbody>
+        </table>
+    </lightning-card> -->
+<h2>using lighning data table</h2>
+
+    <lightning-card>
+
+        <div style="height: 200px;">
+           <lightning-datatable
+                key-field="id"
+                data={employeesInfo}
+                columns={columns}>
+        </lightning-datatable>
+        </div>
+    </lightning-card>
+</template>

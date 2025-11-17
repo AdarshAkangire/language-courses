@@ -1,0 +1,38 @@
+<template>
+  <!-- for:each -->
+  <lightning-card title="My task list via foreach loop">
+    <p class="slds-p-horizontal_small">
+      <template for:each={taskList} for:item="eachTask">
+        <div key={eachTask.taskID}>
+          {eachTask.taskName} ----- {eachTask.taskPriority} ----- {eachTask.taskStatus}
+        </div>
+      </template>
+    </p>
+  </lightning-card>
+
+  <!-- iterator -->
+  <lightning-card title="M task list via itrators">
+    <p class="slds-p-horizontal_small">
+      <template iterator:task={taskList}>
+        <template lwc:if={task.first}>
+          TOP PRIORITY FOR THE TASK
+          <p key={task.value.taskID}>
+            <b>{task.value.taskName} - {task.value.taskPriority}</b>
+          </p>
+        </template>
+
+        <!-- Main item display -->
+        <div key={task.value.taskID}>
+          {task.index} - {task.value.taskName} - {task.value.taskPriority} - {task.value.taskStatus}
+        </div>
+
+        <template lwc:if={task.last}>
+          LEAST PRIORITY FOR THE TASK
+          <p key={task.value.taskID}>
+            <b>{task.value.taskName} - {task.value.taskPriority}</b>
+          </p>
+        </template>
+      </template>
+    </p>
+  </lightning-card>
+</template>

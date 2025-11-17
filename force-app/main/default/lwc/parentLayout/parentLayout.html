@@ -1,0 +1,28 @@
+<template>
+    
+    <lightning-card>
+        <c-child-search-component users-list={users}></c-child-search-component><br>
+          <div style="height: 200px;">
+        <lightning-datatable
+                key-field="id"
+                data={users}
+                columns={columns}>
+        </lightning-datatable>
+    </div>
+    <lightning-button label="Search" onclick={callChildSearch}></lightning-button>
+    
+       <template lwc:if={hasRecords}>
+           <lightning-datatable
+                key-field="id"
+                data={searchRecords}
+                columns={columns}>
+        </lightning-datatable>
+       </template>
+        <template lwc:else>
+            <div class="slds-p-around_small">
+                ⚠️ No Data Found
+            </div>
+        </template>
+      
+    </lightning-card>
+</template>
